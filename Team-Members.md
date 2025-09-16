@@ -12,6 +12,6 @@ Kelton – Frontend Developer
 
 Mwale – Backend Developer
 
-Shepard – Backend Developer
+Shepherd – Backend Developer
 
 Lawrence – Backend Developer & Integrations
