@@ -1,17 +1,19 @@
-Welcome to the online-job-portal-group-6 wiki!
+# 🧭 Online Job Portal - Group 6 Wiki
 
-Loretta Moyo - Product Owner
+Welcome to the **Online Job Portal (Group 6)** project wiki!  
+This document introduces our amazing team and their respective roles in the project.
 
-Privilege – Program Specification & Documentation Lead
+---
 
-Natasha – UI/UX Designer & Frontend Developer
+## 👥 Team Members & Roles
 
-Floyd – UI/UX Designer & Frontend Developer
-
-Kelton – Frontend Developer
-
-Mwale – Backend Developer
-
-Shepherd – Backend Developer
-
-Lawrence – Backend Developer & Integrations
+| **Name**          | **Role**                                      |
+|--------------------|-----------------------------------------------|
+| **Loretta Moyo**   | 🧩 Product Owner                              |
+| **Privilege**       | 📝 Program Specification & Documentation Lead |
+| **Natasha**         | 🎨 UI/UX Designer & Frontend Developer        |
+| **Floyd**           | 🎨 UI/UX Designer & Frontend Developer        |
+| **Kelton**          | 💻 Frontend Developer                         |
+| **Mwale**           | ⚙️ Backend Developer                          |
+| **Shepherd**        | ⚙️ Backend Developer                          |
+| **Lawrence**        | 🔗 Backend Developer & Integrations           |
